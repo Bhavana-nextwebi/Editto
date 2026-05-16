@@ -1,0 +1,1484 @@
+﻿@media (max-width: 576px) {
+    .get-in-touch {
+        padding: 40px 0 !important;
+    }
+
+    .git-box {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 10px;
+    }
+
+    .cta-wrap-content h2 {
+        font-size: 28px !important;
+        line-height: 1.3;
+        margin-bottom: 10px;
+        font-weight: 600 !important;
+    }
+
+    .cta-wrap-content p {
+        font-size: 14px !important;
+        line-height: 1.6;
+        max-width: 100%;
+        margin: 0 ;
+        padding: 0px !important;
+    }
+        .get-in-touch .cta-wrap-content p {
+        font-size: 16px !important;
+    }
+
+
+    .git-wrap {
+        width: 100%;
+        display: flex;
+        justify-content: left;
+    }
+
+    .git-wrap .butn {
+        font-size: 16px !important;
+        padding: 10px 20px !important;
+    }
+
+    .git-wrap .icon img {
+        width: 16px;
+        height: 16px;
+    }
+    .clients-logos img {
+        padding:3px;
+    }
+    .service-text-title {
+        padding-top: 20px;
+    }
+}
+
+
+
+@media (max-width: 576px) {
+    .why-create-item {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+        justify-content: center;
+    }
+
+    .why-create-item .col-lg-4 {
+        width: 100%;
+    }
+
+
+}
+
+
+
+
+
+
+
+
+
+
+/* Base styles (for desktop-first design) */
+.our-work-card video {
+    width: 100%;
+    height: 550px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.play-button-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.video-play-btn svg {
+    width: 60px;
+    height: 60px;
+}
+
+/* ============================= */
+/* Breakpoints Matching Swiper.js */
+/* ============================= */
+
+
+/*@media (max-width: 1280px) {
+    .our-work-card video {
+        height: 500px;
+    }
+}
+
+
+@media (max-width: 1024px) {
+    .our-work-card video {
+        height: 450px;
+    }
+}*/
+
+
+@media (max-width: 992px) {
+    .our-work-card video {
+        height: 450px;
+    }
+
+    .video-play-btn svg {
+        width: 50px;
+        height: 50px;
+    }
+
+    .play-button-overlay {
+        justify-content: center;
+        align-items: center;
+    }
+}
+
+
+/* 768px and below (Tablet Landscape) */
+@media (max-width: 768px) {
+    .our-work-card video {
+        height: 400px;
+    }
+
+    .video-play-btn svg {
+        width: 50px;
+        height: 50px;
+    }
+}
+
+/* 576px and below (Tablet Portrait / Large Mobile) */
+@media (max-width: 576px) {
+    .our-work-card video {
+        height: 320px !important;
+    }
+
+    .video-play-btn svg {
+        width: 45px;
+        height: 45px;
+    }
+}
+
+/*
+ 360px and below (Small Mobile) */
+@media (max-width: 360px) {
+    .our-work-card video {
+        height: 260px;
+    }
+
+    .video-play-btn svg {
+        width: 40px;
+        height: 40px;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ============================= */
+/* RESPONSIVE DESIGN             */
+/* ============================= */
+
+
+
+/*our services 480*/
+
+/* Media Query for 380px and below */
+/*@media (max-width: 480px) {
+
+
+    .about-us-content p {
+        font-size: 13px;
+        line-height: 1.5;
+        margin-bottom: 0.75rem !important;
+    }
+
+
+    .head h5 {
+        font-size: 16px;
+        margin-bottom: 8px !important;
+    }
+
+    .head h6 {
+        font-size: 13px !important;
+        line-height: 1.4;
+    }
+
+
+    .package-sample-video h4 {
+        font-size: 14px;
+        margin-bottom: 8px;
+    }
+
+    .package-sample-video {
+        margin-bottom: 15px;
+    }
+
+        .package-sample-video .hover-content img,
+        .package-sample-video .bg-img {
+            height: 120px;
+        }
+
+
+    .feat {
+        margin-bottom: 15px !important;
+        padding-bottom: 15px !important;
+    }
+
+        .feat ul.rest li {
+            font-size: 12px !important;
+            line-height: 1.5;
+            margin-bottom: 8px;*/
+/*            padding-left: 22px;*/
+/*}
+
+            .feat ul.rest li .icon {
+                font-size: 10px;
+                margin-right: 6px;
+            }
+
+
+    .more-features {
+        font-size: 12px;
+        margin-top: 10px;
+    }
+
+
+    .modal-title {
+        font-size: 16px !important;
+    }
+
+    .modal-body ul.rest li {
+        font-size: 12px;
+        line-height: 1.5;
+        margin-bottom: 8px;
+    }
+
+
+    .amount-placeorder {
+        flex-direction: column;*/
+/* gap: 12px; */
+/*align-items: center;
+        column-gap: 70px;
+    }
+   
+
+    .amount h2 {
+        font-size: 24px;
+    }
+
+        .amount h2 span {
+            font-size: 18px;
+        }
+
+
+    .butn-md {
+        padding: 10px 30px;
+        font-size: 13px;
+        width: 100%;
+    }
+
+        .butn-md .text {
+            font-size: 16px;
+        }
+
+    .package-swiper .swiper-slide {
+        padding: 10px;
+        left: 20px;
+    }
+
+    .item {
+        padding: 15px;
+    }
+
+    .mb-20 {
+        margin-bottom: 15px !important;
+    }
+
+    .mb-50 {
+        margin-bottom: 30px !important;
+    }
+
+
+    .swiper-button-prev,
+    .swiper-button-next {
+        width: 30px;
+        height: 30px;
+    }
+
+        .swiper-button-prev::after,
+        .swiper-button-next::after {
+            font-size: 16px;
+        }
+
+    .swiper-pagination {
+        bottom: 5px;
+    }
+
+    .swiper-pagination-bullet {
+        width: 6px;
+        height: 6px;
+        margin: 0 3px;
+    }
+
+
+    .play-button a {
+        width: 50px;
+        height: 50px;
+        font-size: 16px;
+    }
+
+
+    .col-12 {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    .row {
+        margin-left: -10px;
+        margin-right: -10px;
+    }
+
+
+    .modal-dialog {
+        margin: 10px;
+    }
+
+    .modal-content {
+        padding: 15px;
+    }
+
+    .modal-header {
+        padding: 12px 15px;
+    }
+
+    .modal-body {
+        padding: 15px;
+    }*/
+
+/* Close Button */
+/*.btn-close {
+        width: 20px;
+        height: 20px;
+    }
+  
+
+
+
+}*/
+
+
+
+
+
+@media (max-width: 480px) {
+
+    .about-us-content p {
+        font-size: 13px;
+        line-height: 1.5;
+        margin-bottom: 0.75rem !important;
+    }
+
+    .head h5 {
+        font-size: 16px;
+        margin-bottom: 8px !important;
+    }
+
+    .head h6 {
+        font-size: 13px !important;
+        line-height: 1.4;
+    }
+
+    .package-sample-video h4 {
+        font-size: 14px;
+        margin-bottom: 8px;
+    }
+
+    .package-sample-video {
+        margin-bottom: 15px;
+    }
+
+    .package-sample-video .hover-content img,
+    .package-sample-video .bg-img {
+        height: 120px;
+    }
+
+    .feat {
+        margin-bottom: 15px !important;
+        padding-bottom: 15px !important;
+    }
+
+    .feat ul.rest li {
+        font-size: 16px !important;
+        line-height: 1.5;
+        margin-bottom: 8px;
+    }
+
+    .feat ul.rest li .icon {
+        font-size: 10px;
+        margin-right: 6px;
+    }
+
+    .more-features {
+        font-size: 14px;
+        margin-top: 10px;
+    }
+
+    .modal-title {
+        font-size: 16px !important;
+    }
+
+    .modal-body ul.rest li {
+        font-size: 12px;
+        line-height: 1.5;
+        margin-bottom: 8px;
+    }
+
+    .amount-placeorder {
+        flex-direction: column;
+        align-items: center;
+        column-gap: 70px;
+    }
+
+    .amount h2 {
+        font-size: 24px;
+    }
+
+    .amount h2 span {
+        font-size: 30px !important;
+    }
+
+    .butn-md {
+        padding: 10px 30px;
+        font-size: 13px;
+        width: 100%;
+    }
+
+    .butn-md .text {
+        font-size: 16px;
+    }
+
+    .package-swiper .swiper-slide {
+        padding: 10px;
+        left: 6px;
+    }
+
+    .package-swiper .swiper-slide .item {
+        min-height: 450px!important;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        background: #fff;
+        border-radius: 10px;
+        padding: 10px;
+        left: 19px;
+        width: 90%;
+    }
+
+    .item {
+        padding: 15px;
+    }
+
+    .mb-20 {
+        margin-bottom: 15px !important;
+    }
+
+    .mb-50 {
+        margin-bottom: 30px !important;
+    }
+
+    .swiper-button-prev,
+    .swiper-button-next {
+        width: 40px;
+        height: 40px;
+    }
+
+    .swiper-button-prev::after,
+    .swiper-button-next::after {
+        font-size: 20px;
+        font-weight: 600;
+    }
+
+    .swiper-pagination {
+        bottom: 50px;
+    }
+
+    .swiper-pagination-bullet {
+        width: 6px;
+        height: 6px;
+        margin: 0 3px;
+    }
+
+    .play-button a {
+        width: 50px;
+        height: 50px;
+        font-size: 16px;
+    }
+
+    /* .col-12 {
+        padding-left: 27px;
+        padding-right: 10px;
+    } */
+
+
+    /* .row {
+        margin-left: -10px;
+        margin-right: -10px;
+    } */
+
+    .modal-dialog {
+        margin: 10px;
+    }
+
+    .modal-content {
+        padding: 0px;
+    }
+
+    .modal-header {
+        padding: 12px 15px;
+    }
+
+    .modal-body {
+        padding: 15px;
+    }
+
+    /* Close Button */
+    .btn-close {
+        width: 20px;
+        height: 20px;
+    }
+}
+
+
+
+
+
+
+
+
+
+@media (max-width: 576px) {
+    .swiper.package-swiper {
+        padding: 5px 0;
+    }
+
+    .swiper-slide {
+        padding: 0 8px;
+    }
+
+    /*        .swiper-slide .item {
+            padding: 20px 15px; 
+        }*/
+
+    .package-sample-video {
+        min-height: 180px;
+    }
+
+    .package-swiper .swiper-slide .item {
+        min-height: 400px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        background: #fff;
+        border-radius: 10px;
+        padding: 10px;
+        left: 10px;
+        width: 90%;
+    }
+}
+
+
+/* .swiper.package-swiper {
+    margin: 0 -10px;
+    width: 100%;
+} */
+
+@media (max-width: 576px) {
+    /* .swiper.package-swiper {
+        margin: 0 -8px;
+        width: 100%;
+    } */
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 480px) {
+    /*        .sec-head {
+            margin-bottom: 40px !important;
+        }*/
+
+    .gl-section {
+        row-gap: 15px !important;
+    }
+
+    .gallery-content {
+        margin-bottom: 15px !important;
+    }
+
+    .gallery-content .img img {
+        width: 100%;
+        height: auto;
+        border-radius: 10px;
+    }
+
+    .col-lg-5,
+    .col-lg-7 {
+        /*            text-align: center;*/
+    }
+
+    .sub-head {
+        margin-bottom: 10px !important;
+    }
+
+    h5 {
+        font-size: 16px !important;
+        line-height: 1.4;
+    }
+
+
+}
+
+@media (max-width: 480px) {
+
+    /* .swiper.package-swiper {
+        margin: -30px -8px;
+        width: 100%;
+    } */
+}
+
+@media (max-width: 480px) {
+    .get-in-touch {
+        padding: 0px 0 !important;
+        margin-bottom: 20px;
+    }
+}
+
+
+@media (max-width: 480px) {
+    .git-box.git-box1 {
+        padding: 16px 25px  !important;
+        text-align: center;
+    }
+}
+
+/*contact secton*/
+@media (max-width: 480px) {
+
+    /* General Container Adjustments */
+    .box {
+        padding: 30px 15px !important;
+    }
+
+    .sec-head h4 {
+        font-size: 28px !important;
+        margin-bottom: 10px !important;
+    }
+
+    .sec-head p {
+        font-size: 16.5px !important;
+        line-height: 1.5;
+        margin-bottom: -38px !important;
+    }
+
+    /* Contact Form Adjustments */
+    .contact-form {
+        margin-top: 25px !important;
+    }
+
+    .contact-form .form-group {
+        margin-bottom: 20px !important;
+    }
+
+    .contact-form label {
+        font-size: 14px !important;
+        margin-bottom: 5px !important;
+        display: block;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+        width: 100% !important;
+        font-size: 14px !important;
+        padding: 10px 12px !important;
+        border-radius: 6px;
+    }
+
+    .contact-form textarea {
+        resize: vertical;
+        min-height: 100px;
+    }
+
+    /* Button Styling */
+    .butn {
+        /*            width: 100%;*/
+        justify-content: center;
+        font-size: 15px;
+    }
+
+    .butn .icon {
+        margin-left: 8px !important;
+    }
+
+    /*     Column Stacking 
+    .col-lg-4,
+    .col-lg-7,
+    .offset-lg-1 {
+        width: 100% !important;
+        margin-left: 0 !important;
+    }*/
+
+    /* Text Alignment */
+    /* .info {
+        text-align: center !important;
+        margin-bottom: 30px !important;
+    } */
+
+    /* Message Area */
+    .messages {
+        font-size: 13px;
+        text-align: center;
+    }
+
+    button.butn.butn-md.butn-bord.butn-rounded.butn-black {
+        font-size: 18px;
+        position: relative;
+        right: 19px;
+    }
+}
+/* Remove all extra space from swiper slides on mobile */
+@media (max-width: 767px) {
+    .package-swiper {
+        overflow: hidden;
+    }
+
+    .package-swiper .swiper-wrapper {
+        align-items: stretch;
+    }
+
+    .package-swiper .swiper-slide {
+        height: auto !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        display: flex;
+        align-items: stretch;
+    }
+
+    /* Remove wrapper div margin */
+    .package-swiper .swiper-slide > div {
+        margin: 0 !important;
+        padding: 0 !important;
+        width: 100%;
+    }
+
+    /* Remove margin from the card itself */
+    .package-swiper .item {
+        margin: 0 !important;
+        min-height: auto !important;
+        height: 100%;
+    }
+
+    /* Remove top margin from Podcast card */
+    .package-swiper .item.mt-5 {
+        margin-top: 0 !important;
+    }
+
+    /* Remove Bootstrap utility margins if present */
+    .package-swiper .mb-20,
+    .package-swiper .md-mb50 {
+        margin-bottom: 0 !important;
+    }
+}
+
+@media (max-width: 576px) {
+    .butn.butn-bord {
+        border: 1px solid rgba(255, 255, 255, 0.3);
+        margin-top: 10px;
+    }
+    .faq-left-section {
+        padding: 20px 15px;
+    }
+}
+
+@media (max-width: 768px) {
+    .butn.butn-bord {
+        border: 1px solid rgba(255, 255, 255, 0.3);
+        margin-top: 12px;
+    }
+    .swiper-pagination {
+        bottom: 20px!important;
+    }
+     .clients-logos-wrapper {
+        overflow: hidden;
+        width: 100%;
+        position: relative;
+    }
+
+    .clients-logos {
+        display: flex;
+        flex-wrap: nowrap;
+        gap: 15px;
+        width: max-content;
+        animation: clientScroll 20s linear infinite;
+    }
+
+    .clients-logos img {
+        flex: 0 0 calc(50vw - 20px); /* Show exactly 2 logos */
+        max-width: calc(50vw - 20px);
+        height: auto;
+        object-fit: contain;
+    }
+
+    /* Pause on hover */
+    .clients-logos:hover {
+        animation-play-state: paused;
+    }
+        @keyframes clientScroll {
+        0% {
+            transform: translateX(0);
+        }
+        100% {
+            transform: translateX(-50%);
+        }
+    }
+    .package-swiper {
+        overflow: hidden;
+    }
+
+    .package-swiper .swiper-wrapper {
+        align-items: stretch;
+    }
+
+    .package-swiper .swiper-slide {
+        height: auto !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        display: flex;
+        align-items: stretch;
+    }
+
+    /* Remove wrapper div margin */
+    .package-swiper .swiper-slide > div {
+        margin: 0 !important;
+        padding: 0 !important;
+        width: 100%;
+    }
+
+    /* Remove margin from the card itself */
+    .package-swiper .item {
+        margin: 0 !important;
+        min-height: auto !important;
+        height: 100%;
+    }
+
+    /* Remove top margin from Podcast card */
+    .package-swiper .item.mt-5 {
+        margin-top: 0 !important;
+    }
+
+    /* Remove Bootstrap utility margins if present */
+    .package-swiper .mb-20,
+    .package-swiper .md-mb50 {
+        margin-bottom: 0 !important;
+    }
+}
+
+@media (max-width: 992px) {
+    .butn.butn-bord {
+        border: 1px solid rgba(255, 255, 255, 0.3);
+        margin-top: 12px;
+    }
+}
+
+
+
+
+
+
+
+
+
+/**/
+@media (max-width: 768px) {
+    .price .item .amount h2 {
+        font-size: 38px !important;
+        line-height: 1.2;
+        font-weight: 450;
+    }
+
+    .price .item .amount h2 span {
+        font-size: 34px;
+    }
+
+    .services-cst .item h6 {
+        font-size: 12px !important;
+    }
+
+
+    h5.mb-10 {
+        font-size: 18px !important;
+    }
+    .clients-logos img {
+        padding:3px;
+    }
+}
+
+
+
+/*   992 */
+@media (max-width: 991px) {
+    .price .item .amount h2 {
+        font-size: 40px !important;
+        line-height: 1.2;
+        font-weight: 450;
+    }
+
+    .price .item .amount h2 span {
+        font-size: 34px;
+    }
+
+    .services-cst .item h6 {
+        font-size: 12px !important;
+    }
+
+
+    h5.mb-10 {
+        font-size: 18px !important;
+    }
+    .clients-logos img {
+        padding:6px;
+    }
+}
+
+
+/*1199*/
+
+
+
+
+@media (max-width: 1199px) {
+    .our-work-card video {
+        width: 100%;
+        height: 480px;
+        object-fit: cover;
+        border-radius: 12px;
+    }
+    .clients-logos img{
+        padding: 10px;
+    }
+}
+
+
+
+
+/*1365*/
+
+
+@media (max-width: 1365px) {
+    .price .item .amount h2 {
+        font-size: 40px;
+        line-height: 1;
+        font-weight: 450;
+    }
+
+    .price .item .amount h2 span {
+        font-size: 34px;
+    }
+
+    .services-cst .item h6 {
+        font-size: 14px !important;
+    }
+
+
+    h5.mb-10 {
+        font-size: 20px !important;
+    }
+}
+
+
+
+
+
+@media (max-width: 768px) {
+    .bg-img.bg-img1 {
+        height: 140px !important;
+        border-radius: 8px !important;
+    }
+}
+
+
+
+
+
+@media (max-width: 880px) {
+    .bg-img.bg-img2 {
+        position: relative;
+        height: 138px;
+        border-radius: 10px;
+    }
+}
+
+@media (max-width: 768px) {
+    .bg-img.bg-img33 {
+        position: relative;
+        height: 165px;
+    }
+}
+
+
+
+/* new-responsive css
+=======================*/
+@media (max-width: 1599px) {
+
+    /* for screen 1440px  */
+    .faq-description.mb-4 {
+        margin-bottom: 0px !important;
+    }
+
+    .mt-60 {
+        margin-top: 40px;
+    }
+}
+
+@media (max-width: 1439px) {
+    /* for screen 1366px  */
+}
+
+@media (max-width: 1365px) {
+
+    /* for screen 1200px  */
+    .price .item .amount h2 {
+        font-size: 39px !important;
+    }
+
+    .price .item button {
+        padding: 14px 30px;
+    }
+
+    .services-cst .item h6 {
+        font-size: 16px !important;
+    }
+}
+
+@media (max-width: 1199px) {
+
+    /* for screen 992px  */
+    .navbar .navbar-nav .nav-link {
+        font-size: 16px;
+    }
+
+    h5 {
+        font-size: 26px;
+    }
+
+    .about-us-content p {
+        font-size: 26px;
+    }
+}
+
+@media (max-width: 991px) {
+    /* for screen 768px  */
+
+    .sub-footer .md-mb50 {
+        margin-bottom: 0px !important;
+    }
+
+    .logo.md-mb80 {
+        margin-bottom: 0px !important;
+    }
+
+    .footer-row>* {
+        margin: 20px 0px !important;
+    }
+
+    .place-in-center,
+    .footer-sa .contact-info .social-icon a {
+        text-align: center !important;
+    }
+
+    /* .row-remove-left-padding>* {
+        padding-left: 0px !important;
+    } */
+
+    .contact-sa .box {
+        padding: 80px 30px;
+    }
+
+    /* .col-remove-left-padding {
+        padding-left: 21px !important;
+    } */
+
+    .col-remove-left-padding .info {
+        padding-bottom: 20px;
+    }
+
+    .faq-section.faq-section.py-5 {
+        padding-top: 0px !important;
+    }
+
+    .get-in-touch p {
+        font-size: 18px;
+    }
+
+    .git-box {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .about-us-content p {
+        font-size: 24px;
+    }
+
+    .custom-font {
+        font-size: 24px;
+    }
+
+    .margin-btm-20 {
+        margin-bottom: 20px;
+    }
+
+}
+
+@media (max-width: 767px) {
+
+    /* for screen 576px  */
+    .custom-font,
+    .about-us-content p {
+        font-size: 20px !important;
+    }
+
+    .sec-head .sub-head {
+        font-size: 28px;
+    }
+
+    .get-in-touch p {
+        font-size: 18px !important;
+    }
+
+    .modal {
+    position: fixed !important;
+    z-index: 999999 !important;
+}
+    #place-order {
+    overflow-y: auto !important;
+  }
+
+  #place-order .modal-dialog {
+    max-width: 100%;
+    margin: 20px 10px 20px !important;
+  }
+
+  #place-order .modal-content {
+    border-radius: 16px !important;
+    overflow: visible !important;
+    height: auto !important;
+    min-height: auto !important;
+  }
+
+  #place-order .modal-body {
+    overflow: visible !important;
+    height: auto !important;
+    max-height: none !important;
+    padding: 0 !important;
+  }
+
+  #place-order .modal-body-flex {
+    display: block !important;
+    height: auto !important;
+  }
+
+  #place-order .left-section,
+  #place-order .right-section {
+    width: 100%;
+    height: auto !important;
+    max-height: none !important;
+    overflow: visible !important;
+  }
+
+  #place-order .right-section {
+    padding: 20px 15px 20px !important;
+  }
+
+  /* #place-order .place-your-order-form {
+    padding-bottom: 60px;
+  } */
+
+
+  .team-cst .sec-head {
+        margin-bottom: 20px !important;
+        padding-bottom: 0 !important;
+    }
+
+    /* Remove unnecessary margin from title */
+    .team-cst .our-work1 {
+        margin-bottom: 0 !important;
+    }
+
+    /* Prevent swiper from adding extra height */
+    .team-cst .swiper-slide {
+        height: auto !important;
+    }
+
+    /* If compact-reels is hidden on desktop, ensure no extra space */
+    .compact-reels {
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+    .our-work-slider {
+    position: relative;
+    }
+    .git-box {
+    padding: 5px;
+    }
+        .git-box.git-box1 {
+        padding: 0px !important;
+        }
+
+}
+
+@media (max-width: 576px) {
+
+    /* for screen mobile  */
+    .hero-banner .butn.butn-rounded {
+        margin-top: 20px;
+    }
+
+    .custom-font,
+    .about-us-content p {
+        font-size: 18px !important;
+    }
+
+    .d-none-mobile {
+        display: none !important;
+    }
+
+    .d-none-desktop {
+        display: grid !important;
+        grid-template-columns: repeat(2, 1fr);
+        place-content: center;
+        gap: 5px;
+    }
+    .service-item i {
+        margin-right: 5px;
+        font-size: 12px;
+    }
+
+    .services-sa .mb-100 {
+        margin-bottom: 40px !important;
+    }
+
+    .service-item {
+        display: flex;
+        justify-content: center;
+        font-size: 16px;
+        background-color: black;
+        border-radius: 20px;
+    }
+    .service-item {
+    display: flex;
+    align-items: center;
+    font-size: 20px;
+    white-space: none;
+    font-weight: 232;
+    }
+
+    .inner-service {
+        padding: 15px;
+        font-size: 10px;
+    }
+
+    .services-sa.section-padding {
+        padding-bottom: 0px !important;
+    }
+    .row.footer-row{
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+    }
+    
+
+    .why-create-discription p {
+        font-size: 14px !important;
+    }
+
+    .sec-head h2 {
+        text-align: left !important;
+        font-size: 28px !important;
+    }
+    .section-padding{
+        padding: 20px 0px !important;
+    }
+
+    /* .about-us-content
+{
+    padding-left: 10px;
+} */
+ .about-us-content p{
+    text-align: left;
+
+ }
+    .swiper-button-next {
+        right: 0px;
+        left: auto;
+    }
+
+    .swiper-button-prev {
+        left: 0px !important;
+    }
+
+    /* .package-swiper .swiper-slide .item {
+        left: 18px !important;
+    } */
+
+    .feat li {
+        text-align: left;
+    }
+
+    button.butn.butn-md.butn-bord.butn-rounded.butn-black {
+        right: 0px !important;
+    }
+
+    .item {
+        text-align: left !important;
+    }
+
+    .get-in-touch {
+        margin-top: 20px;
+    }
+
+    .git-box.git-box1 {
+        margin: 0px auto;
+    }
+
+    .team-cst {
+        background-color: #fff !important;
+    }
+
+    .width-full {
+        width: 100%;
+        text-align: center;
+    }
+
+    .price .item button {
+        width: 80% !important;
+    }
+
+
+    .butn-md .text {
+        font-size: 18px !important;
+    }
+
+    .price .item .amount h2 {
+        font-size: 34px !important;
+    }
+    .remove-mpb.mb-30.pb-30
+    {
+        margin-bottom: 10px !important;
+        padding-bottom: 10px !important;
+    }
+    .git-box.git-box1
+    {
+        text-align: left !important;
+    }
+    .team-cst.section-padding
+
+    {
+        padding-bottom: 8px;
+    }
+    .whychoose
+    {
+     width: auto !important;
+    }
+    .navbar .topnav .butn
+    {
+        margin-right:0px ;
+    }
+      .faq-left-section {
+       
+        margin-bottom: 0px;
+    }
+    .amount
+    {
+        justify-content: center;
+    }
+    .amount-placeorder
+    {
+        flex-direction: column;
+        justify-content: center !important;
+    }
+    .footer-sa .contact-info .social-icon a 
+    {
+        font-size: 16px;
+    }
+    .our-work-slider .swiper-button-prev:after, .our-work-slider .swiper-button-next:after {
+    font-size: 16px;
+
+
+    }  
+
+.our-work-slider .swiper-button-prev, .our-work-slider .swiper-button-next
+{
+    width: 40px;
+    height: 40px;
+}
+.d-desktop-remove
+{
+    display: block;
+    position: relative !important;
+    margin-top: 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(0, 0, 0);
+    border-radius: 50%;
+    margin-bottom: 15px;
+    margin-left: 0px !important;
+}
+.nav-buttons
+{
+    gap:20px;
+    display: flex;
+    justify-content: right;
+    align-items: center;
+}
+.nav-buttons  .swiper-button-next , .nav-buttons .swiper-button-prev
+   {
+    margin-right: 0px !important;
+    color: #ffffff !important;
+}
+
+.package-swiper .swiper-button-next , .package-swiper  .swiper-button-prev
+{
+    margin-right: 0px !important;
+    margin-left: 0px !important ;
+     
+} 
+}
