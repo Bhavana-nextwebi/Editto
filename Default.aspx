@@ -1164,13 +1164,13 @@
                                                                 </div>
 
                                                                 <!-- Right Section - Form -->
-                                                                <input type="hidden" name="buy_package_name" id="place-order-pkg-name" value="">
-                                                                <div class="buy-now-messages form-message" style="display: none;"></div>
-                                                                <div id="place-order-pkg-badge" style="display: none;"></div>
+                                                                
 
                                                                 <div class="right-section bg-white p-5">
                                                                     <div class="place-your-order-form">
-
+                                                                         <input type="hidden" name="buy_package_name" id="place-order-pkg-name" value="">
+ <div class="buy-now-messages form-message" style="display: none;"></div>
+ <div id="place-order-pkg-badge" style="display: none;"></div>
                                                                         <div class="row g-3 mb-3 pop-up-form">
                                                                             <div class="col-md-6 mb-4">
                                                                                 <label class="form-label fw-medium text-black">Full Name<span class="text-danger-asterisk">*</span></label>
@@ -1499,6 +1499,60 @@
                                                                             </div>
 
                                                                             <!-- Upload sections stay the same -->
+                                                                                            <div class="upload-wrapper mt-4">
+                    <!-- Script Upload -->
+                    <div class="upload-box mb-4">
+                        <div class="upload-head">
+                            <div class="upload-icon"><i class="fas fa-cloud-upload-alt"></i></div>
+                            <div>
+                                <h5>Script / Storyboard / Footage Upload<span class="text-danger-asterisk">*</span></h5>
+                                <p>Seamlessly submit your files in one bucket.</p>
+                            </div>
+                        </div>
+                        <label class="upload-area">
+                            <input type="file" name="buy_script_files" multiple hidden>
+                            <div class="upload-content">
+                                <i class="fas fa-cloud-upload-alt"></i>
+                                <h6>Drag & drop files here or <span>click to upload or paste your drive link</span></h6>
+                                <p>Supports: MP4, MOV, AVI, PDF, DOC, PPT, JPG, PNG (Max 5GB)</p>
+                            </div>
+                            <div class="upload-side-icon"><i class="fas fa-folder-open"></i></div>
+                        </label>
+                        <div class="mt-3">
+                            <input type="url" name="buy_drive_link" class="form-control rounded-3" placeholder="Paste your link here">
+
+                            <!-- Script upload box — add this span after the drive link input -->
+                            <%-- <input type="url" name="buy_drive_link" class="form-control rounded-3" placeholder="Paste your link here">
+                            <span class="spn-buy-upload text-danger ms-2"></span>--%>
+                        </div>
+                    </div>
+
+                    <!-- Reference Upload -->
+                    <div class="upload-box">
+                        <div class="upload-head">
+                            <div class="upload-icon"><i class="fas fa-link"></i></div>
+                            <div>
+                                <h5>Reference Films & Mock Edit Attachments<span class="text-danger-asterisk">*</span></h5>
+                                <p>Share references to align on vision before we begin.</p>
+                            </div>
+                        </div>
+                        <label class="upload-area">
+                            <input type="file" name="buy_ref_files" multiple hidden>
+                            <div class="upload-content">
+                                <i class="fas fa-cloud-upload-alt"></i>
+                                <h6>Drag & drop files or <span>Click to Upload</span></h6>
+                                <p>Supports: Video files, Links (YouTube, Vimeo, Drive, etc.)</p>
+                            </div>
+                            <div class="upload-side-icon d-flex gap-2">
+                                <i class="fas fa-film"></i>
+                                <i class="fas fa-link"></i>
+                            </div>
+                        </label>
+                        <div class="mt-3">
+                            <input type="url" name="buy_ref_link" class="form-control rounded-3" placeholder="Paste your link here">
+                        </div>
+                    </div>
+                </div>
 
                                                                             <div class="mb-4 mt-3">
                                                                                 <label class="form-label fw-medium text-black">Others</label>
